@@ -1,0 +1,6 @@
+{
+  "name": "r-34.xyz Reverse Proxy",
+  "description": "Lightweight Node.js/TypeScript reverse proxy for r-34.xyz with /<host>/ external routing, proxy.config.js host allowlist, and environment-based password protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
